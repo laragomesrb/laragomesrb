@@ -3,7 +3,7 @@
   <img src="assets/banniere.png" alt="Lara · See through the data." width="100%">
 </picture>
 
-### Économiste de formation. Je transforme des modèles et des données publiques en outils qu'on comprend en un coup d'œil !
+### Économiste de formation, je transforme des modèles (parfois abstraits) et des données publiques en outils qu'on comprend en un coup d'œil !
 
 Je suis fraîchement diplômée d'un Master 2 en Économie & Data Analysis et, ici, je construis des applications utiles et visuelles : une question intéressante, une méthode expliquée, des données traçables avec une interface toujours agréable :)
 

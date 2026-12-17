@@ -21,8 +21,4 @@ Je suis fraîchement diplômée d'un Master 2 en Économie & Data Analysis et, i
 
 ---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lara-icone-pastis.svg">
-  <img src="lara-icone-cacao.svg" alt="" width="22">
-</picture>
-Fait par Lara
+<img src="lara-icone-cacao.svg" alt="" width="22"> Fait par Lara

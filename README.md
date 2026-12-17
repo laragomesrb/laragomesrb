@@ -5,7 +5,7 @@
 
 ### Économiste de formation. Je transforme des modèles et des données publiques en outils qu'on comprend en un coup d'œil !
 
-Récemment diplômée d'un Master 2 en Économie & Data Analysis. Ici, je construis des applications utiles et visuelles : une question intéressante, une méthode expliquée, des données traçables avec une interface toujours agréable :)
+Je suis fraîchement diplômée d'un Master 2 en Économie & Data Analysis et, ici, je construis des applications utiles et visuelles : une question intéressante, une méthode expliquée, des données traçables avec une interface toujours agréable :)
 
 ## En ce moment
 
